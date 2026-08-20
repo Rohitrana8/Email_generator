@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+python-dotenv
+pwdlib
+google-genai
+pydantic
+slowapi
